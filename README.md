@@ -9,13 +9,13 @@ Asks for a student's name and mark, then prints a grade: excellent, distinction,
 
 ## 2. Contact List Cleaner (cleaner3.py)
 Reads a messy list of names from a text file, removes extra spaces, fixes capital letters, removes duplicates, and saves the clean list to a new file. If the file name is wrong, it shows a friendly message.
-**Skills:** functions, string handling, validation, file reading and writing
 
-**Skills:** file reading and writing, string cleaning, lists, error handling
+**Skills:** functions, string handling, validation, file reading and writing
 
 ## 3. Contact Cleaner (allcleaner.py)
 Reads a contact file (name, email, phone), cleans names, validates emails and Ugandan phone numbers, converts numbers to +256 format, saves the good contacts to a new file and reports the bad ones.
 
+**Skills:** file reading and writing, string cleaning, lists, error handling
 
 ## About me
 Customer support specialist and virtual assistant from Uganda, learning Python to automate data work.
